@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Крестики-нолики против скрипта</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body class="page">
+  <main class="wrapper">
+    <h1 class="title">Крестики-нолики</h1>
+
+    <section class="panel">
+      <p class="player-line">Ваш знак: <span id="player-mark" class="player-mark">&nbsp;</span></p>
+      <p id="status-text" class="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <div id="game-board" class="board-grid" role="grid" aria-label="Игровое поле 3 на 3" aria-describedby="status-text"></div>
+
+    <button id="new-game-button" class="new-game-button" type="button">Новая игра</button>
+
+    <p class="hint">Знак игрока выбирается случайно как орёл или решка (X или O) при каждой загрузке страницы и при нажатии «Новая игра». Скрипт ходит оставшимся знаком, пытаясь обыграть человека.</p>
+
+    <footer class="legend">
+      <span class="legend-item">Клетка поля: <span class="cell cell-demo">X</span></span>
+      <span class="legend-item">Выигрышная линия: <span class="cell winning-cell cell-demo">O</span></span>
+    </footer>
+  </main>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
